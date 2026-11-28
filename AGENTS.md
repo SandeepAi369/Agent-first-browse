@@ -87,7 +87,7 @@ Every modern package exposes an explicit `__all__` barrel in `__init__.py`. Keep
 
 ## 4. Development & Verification Commands (Run Inside WSL)
 
-All commands run inside WSL from `/home/sandeep/agent first IDE` using `.venv/bin/python`:
+All commands run inside WSL from `/home/sandeep/Agent-first-browse` using `.venv/bin/python`:
 
 | Command | Purpose |
 |---|---|

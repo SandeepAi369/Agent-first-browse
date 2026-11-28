@@ -1,5 +1,5 @@
 {
-  "video_path": "/home/sandeep/agent first IDE/docs/assets/raw/agent_first_browse_demo_1280x720.webm",
+  "video_path": "/home/sandeep/Agent-first-browse/docs/assets/raw/agent_first_browse_demo_1280x720.webm",
   "video_size_bytes": 2199710,
   "resolution": "1280x720",
   "task": "Sort products Low \u2192 High, add the 2 cheapest items to cart, and complete checkout",
