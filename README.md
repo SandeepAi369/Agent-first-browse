@@ -2,6 +2,8 @@
 
 # 🌐 Agent First Browse
 
+[![Spark](https://spark.entire.vc/badges/sandeepai369-agent-first-browse/spark.svg?style=flat&theme=orange&metric=none)](https://spark.entire.vc/tools/sandeepai369-agent-first-browse?utm_source=github&utm_medium=readme&utm_campaign=badge&utm_content=flat-orange-none)
+
 **Fast, token-efficient autonomous browser control for AI agents.**
 *Accessibility-tree-first perception · LangGraph verification · Native zero-API MCP & CLI*
 
